@@ -8,6 +8,7 @@ Checks:
 - Cross-references resolve
 - No duplicate verses
 - No null/empty content
+- original.json: same verses, word by word, aligned with ci
 """
 
 import json, sys
@@ -136,6 +137,91 @@ def main():
     else:
         print(f"\n[FAIL] OT/NT split is {len(ot)}/{len(nt)} (expected 23145/7957)")
         errors += 1
+
+    # 7. original.json: every verse in Hebrew / Greek, word by word
+    #    {ref: [[text, strongs, morph], ...]}
+    try:
+        orig = json.load(open("original.json"))
+        print(f"\n[OK] original.json loaded: {len(orig)} verses, "
+              f"{sum(len(w) for w in orig.values())} words")
+    except Exception as e:
+        print(f"\n[FAIL] original.json: {e}")
+        return 1
+    if set(orig) != set(kjv):
+        print(f"[FAIL] original.json keys differ from kjv.json "
+              f"({len(set(kjv) - set(orig))} missing, {len(set(orig) - set(kjv))} extra)")
+        errors += 1
+    else:
+        print("[OK] original.json has exactly the kjv.json references")
+    # Nehemiah 7:68 is not in the Leningrad Codex; every other verse has words.
+    blank = [r for r, ws in orig.items() if not ws]
+    if blank != ["Nehemiah 7:68"]:
+        print(f"[FAIL] unexpected empty verses in original.json: {blank[:5]}")
+        errors += 1
+    else:
+        print("[OK] Only Nehemiah 7:68 is empty (absent from the Leningrad Codex)")
+    shape = [r for r, ws in orig.items() if not all(
+        isinstance(w, list) and len(w) == 3 and isinstance(w[0], str) and w[0]
+        and (w[1] is None or isinstance(w[1], str)) and isinstance(w[2], str) for w in ws)]
+    if shape:
+        print(f"[FAIL] {len(shape)} verses have malformed words: {shape[:5]}")
+        errors += 1
+    else:
+        print("[OK] Every word is [text, strongs, morph]")
+    hebrew = lambda t: any("\u05D0" <= c <= "\u05EA" for c in t)
+    greek = lambda t: any("\u03B1" <= c <= "\u03C9" for c in t)
+    wrong = []
+    for r, ws in orig.items():
+        is_nt = r.rsplit(" ", 1)[0] in nt_books
+        for w in ws:
+            nums = w[1].split("+") if w[1] else []
+            if not (greek(w[0]) if is_nt else hebrew(w[0])) or any(n[0] != ("G" if is_nt else "H") for n in nums):
+                wrong.append(r); break
+    if wrong:
+        print(f"[FAIL] {len(wrong)} verses in the wrong language (first 5: {wrong[:5]})")
+        errors += 1
+    else:
+        print("[OK] Old Testament is Hebrew (H numbers), New Testament is Greek (G numbers)")
+    unknown = sorted({n for ws in orig.values() for w in ws if w[1]
+                      for n in w[1].split("+") if n not in sm})
+    if unknown:
+        print(f"[FAIL] {len(unknown)} Strong's numbers in original.json are not in sm: {unknown[:5]}")
+        errors += 1
+    else:
+        print("[OK] Every Strong's number in original.json has its word in sm")
+    # Alignment: a verse's original words should carry the Strong's numbers
+    # the KJV tags in that verse (ci). A verse filed under the wrong reference
+    # would share almost none (moving a whole book by one verse puts most of
+    # its verses under 25%). (Greek pronoun and verb forms often have their own
+    # number in the KJV tagging, e.g. G5213 ὑμῖν for G4771 σύ; roots links them.)
+    by_verse = {}
+    for n, refs in ci.items():
+        for r in refs:
+            by_verse.setdefault(r, set()).add(n)
+    def kin(n):   # n and what roots links it to, up to two steps
+        near = {n} | set(roots.get(n, []))
+        return near | {m for x in near for m in roots.get(x, [])}
+    back = {}
+    for n, rs in roots.items():
+        for m in rs:
+            back.setdefault(m, set()).add(n)
+    shared = []
+    for r, ws in orig.items():
+        want = by_verse.get(r)
+        if want and ws:
+            have = {n for w in ws if w[1] for n in w[1].split("+")}
+            have |= {m for n in have for m in back.get(n, ())}
+            hit = sum(1 for n in want if kin(n) & have)
+            shared.append((hit / len(want), r))
+    mean = sum(s for s, _ in shared) / len(shared)
+    stray = [r for s, r in shared if s < 0.25]
+    if mean < 0.95 or stray:
+        print(f"[FAIL] original.json alignment with ci: mean {mean:.3f}, "
+              f"{len(stray)} verses share under 25% (first 5: {stray[:5]})")
+        errors += 1
+    else:
+        print(f"[OK] original.json aligns with ci: verses share {mean:.1%} of "
+              f"their KJV Strong's numbers on average, none under 25%")
 
     print("\n" + "=" * 60)
     if errors == 0:
