@@ -52,7 +52,11 @@ original["John 1:1"][-3:]
 " ".join(w[0] for w in original["Genesis 1:1"]).replace("־ ", "־")
 
 # every verse where a Strong's number stands in the original text
-[r for r, ws in original.items() if any(w[1] == "H430" for w in ws)]
+[r for r, ws in original.items() if any(w[1] == "H1961" for w in ws)]
+# → 3,131 verses. strongs["ci"]["H1961"] has 72: ci follows the KJV's
+#   Strong's tagging, which, like Strong's printed concordance, leaves the
+#   commonest words mostly untagged (הָיָה "to be", לֹא "not", עַל "upon",
+#   אֵת). For those, count from original.json.
 
 # the original word at G26
 strongs["sm"]["G26"]
