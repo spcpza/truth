@@ -96,7 +96,7 @@ def main():
 
     # Check that verse refs in ci actually exist in kjv
     missing_verses = []
-    for s_num, verses in list(ci.items())[:1000]:  # sample first 1000
+    for s_num, verses in ci.items():
         for vref in verses:
             if vref not in kjv:
                 missing_verses.append(vref)
@@ -104,7 +104,7 @@ def main():
         print(f"[FAIL] {len(missing_verses)} verse refs in ci not found in kjv")
         errors += 1
     else:
-        print("[OK] Sampled verse refs in ci resolve in kjv")
+        print("[OK] Every verse ref in ci resolves in kjv")
 
     # A verse's last tagged word must be indexed too (it once was dropped:
     # Gen 2:7 "a living soul" was missing from H5315).
@@ -122,10 +122,13 @@ def main():
                 "Galatians","Ephesians","Philippians","Colossians","1 Thessalonians","2 Thessalonians",
                 "1 Timothy","2 Timothy","Titus","Philemon","Hebrews","James","1 Peter","2 Peter",
                 "1 John","2 John","3 John","Jude","Revelation"}
-    ot = [r for r in kjv if r.split()[0] not in nt_books]
-    nt = [r for r in kjv if r.split()[0] in nt_books]
-    print(f"\n[OK] OT verses: {len(ot)}")
-    print(f"[OK] NT verses: {len(nt)}")
+    ot = [r for r in kjv if r.rsplit(" ", 1)[0] not in nt_books]
+    nt = [r for r in kjv if r.rsplit(" ", 1)[0] in nt_books]
+    if (len(ot), len(nt)) == (23145, 7957):
+        print(f"\n[OK] OT verses: {len(ot)}, NT verses: {len(nt)}")
+    else:
+        print(f"\n[FAIL] OT/NT split is {len(ot)}/{len(nt)} (expected 23145/7957)")
+        errors += 1
 
     print("\n" + "=" * 60)
     if errors == 0:
