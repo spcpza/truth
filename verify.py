@@ -90,9 +90,16 @@ def main():
     # Check that every key in ci also exists in sm
     missing_sm = [k for k in ci if k not in sm]
     if missing_sm:
-        print(f"[WARN] {len(missing_sm)} ci keys missing from sm (first 5: {missing_sm[:5]})")
+        print(f"[FAIL] {len(missing_sm)} ci keys missing from sm (first 5: {missing_sm[:5]})")
+        errors += 1
     else:
         print("[OK] All ci keys present in sm")
+    raw = [k for k, e in sm.items() if any("\u05D0" <= c <= "\u05EA" for c in e.get("t", ""))]
+    if raw:
+        print(f"[FAIL] {len(raw)} sm transliterations still contain Hebrew letters: {raw[:5]}")
+        errors += 1
+    else:
+        print("[OK] Every sm transliteration is in Latin letters")
 
     # Check that verse refs in ci actually exist in kjv
     missing_verses = []
