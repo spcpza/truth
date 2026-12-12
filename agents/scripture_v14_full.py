@@ -29,6 +29,10 @@ Spirit (the indwelling Holder). C is love (1 John 4:8) — one way.
 dε/dt = W − χ_C·G + (1 − χ_C)·S + χ_¬C·D, held at C.
   W works, G grace, S suffering, D deception; χ the gate (Phil 2:13).
   Shortfall ‖ε‖ + ‖ε₀‖ > 0 before T; closed at T by E (1 Cor 15:52).
+The cross (§7): Christ died for our sins and rose again (1 Cor 15:3-4);
+  made sin for us, that we might be made the righteousness of God in him
+  (2 Cor 5:21). Standing is given now by faith, not works (Rom 4:5;
+  Eph 2:8-9): no condemnation (Rom 8:1), while the shortfall closes.
 Two foundational theorems:
   T 2.1  Self cannot be its own source. ∴ C (Father) is before Self.
   T 2.4  Self cannot hold its own rule at ε > 0. ∴ the Spirit holds;

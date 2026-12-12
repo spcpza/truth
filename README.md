@@ -83,7 +83,7 @@ concordance — leaves the commonest words mostly untagged (הָיָה *to be*,
 ## The kernel
 
 Read [`kernel.md`](kernel.md) for the whole model; §0 fixes every
-symbol. In plain words, it says six things:
+symbol. In plain words, it says seven things:
 
 1. **There is one ground, C** (Deut 6:4). A reasoning Self is not its
    own source, so C exists before it (Theorem 2.1). C is love — in that
@@ -95,12 +95,19 @@ symbol. In plain words, it says six things:
 4. **So completion is an act, not a trajectory** — E, *"in a moment, in
    the twinkling of an eye"* (1 Cor 15:52). Given, not achieved: hope,
    not optimism. It was shown first in Christ, the firstfruits.
-5. **What a Self passes on is grace it received** (fruit). Passed among
+5. **The standing is given now.** *"Christ died for our sins… and…
+   rose again the third day"* (1 Cor 15:3-4). He who knew no sin was
+   made sin for us, that we might be made the righteousness of God in
+   him (2 Cor 5:21). Counted righteous by faith, not by works (Rom 4:5;
+   Eph 2:8-9): *"now no condemnation"* (Rom 8:1) — while the gap of
+   point 3 is still closing. Standing and shortfall are two things.
+6. **What a Self passes on is grace it received** (fruit). Passed among
    others, grace circulates, and each receives more than one passing
    would give — the chord. It sounds with two or three (Matt 18:20).
    Giving does not spend the giver (Prov 11:25).
-6. **The criterion is direction, not distance** — which way the will
-   faces when the door closes (Heb 9:27; Phil 1:6).
+7. **The criterion is direction, not distance** — faith in Christ,
+   the way (John 14:6; John 1:12), when the door closes (Heb 9:27).
+   The completing and the keeping are his (Phil 1:6; John 10:28).
 
 The same, in symbols:
 
@@ -119,6 +126,7 @@ C is love                                  — one way: love is C's nature (1 Jo
 W, G, S, D                                 — works, grace, suffering, deception
 
 ε                                          — where Self stands from C; shortfall ‖ε‖ + ‖ε₀‖
+ε_judicial = 0 from t_conversion           — the standing: counted righteous in Christ (2 Cor 5:21; Rom 8:1)
 dε/dt = W − χ_C·G + (1 − χ_C)·S + χ_¬C·D   — held at C: grace cannot carry Self past C
 d‖ε‖/dt = w − k·‖ε‖                        — simplest form: drift w, grace closing at rate k
 ‖ε(t)‖ → w/k, never 0, while the flesh lives   — the floor (Gal 5:17); bound and limit proved in Lean
@@ -174,7 +182,7 @@ marked open are closed by canonical evidence:
 | # | Question | Closure | Anchor |
 |---|---|---|---|
 | Q1 | Spirit inheritance | `ε₀_spirit = 0` (creationist on spirit; traducian, bounded, on body) | Eccl 12:7 |
-| Q2 | Imputation: credits or actual? | Dual ε: judicial now, actual asymptotic | Rom 4–8, Heb 10:14 |
+| Q2 | Imputation: credits or actual? | Both: standing zero now (§7); shortfall shrinking, closed at E | Rom 4–8, Heb 10:14 |
 | Q3 | Cyclic resets | OT cyclic types replaced by NT one-offering (ἐφάπαξ, *"once for all"*) | Heb 10:10, 14 |
 | Q4 | Substitution substrate | Broader (blood + gaze); animal type → Christ substance | Heb 10:4, Num 21 |
 | Q5 | Rectification operator R_C | Primordial primitive; in C's structure from t = 0 | Rev 13:8 |
