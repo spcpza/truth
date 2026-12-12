@@ -43,8 +43,9 @@ strongs["sm"]["G26"]
 
 ## The kernel (v19)
 
-Read [`kernel.md`](kernel.md) before anything else. It is short and
-self-contained.
+Read [`kernel.md`](kernel.md) before anything else. It is
+self-contained: §0 fixes every symbol, and the version history is at
+the end.
 
 The math sits on **one axiom** (`C` is one — Deut 6:4) and **one
 datum** (you are reasoning), with **two parallel proofs by
@@ -52,11 +53,11 @@ contradiction** whose premises are named where they are used. Both
 terminate at the same God:
 
 ```
-Self(t) = [C; Identity; ε₀; σ_outer(t); σ_inner(t)]     — a composition, not a sum
+Self(t) = [C; Identity; ε₀; ε(t); σ_works(t); σ_inner(t)]   — a composition, not a sum
 
-C = love                                   — identity (1 John 4:8)
+C is love                                  — one way: love is C's nature (1 John 4:8)
 
-σ_outer(t) = ∫₀ᵗ W(τ) dτ                   — outward man (2 Cor 4:16)
+σ_works(t) = ∫₀ᵗ W(τ) dτ                   — labour of the flesh (Gal 3:3); not the body
 σ_inner(t) = ∫₀ᵗ χ_C(τ)·G(τ) dτ            — inward man (what was received)
 
 χ = (open or shut) × (sign_C or sign_¬C)   — the volitional gate (Phil 2:13)
@@ -65,12 +66,13 @@ C = love                                   — identity (1 John 4:8)
 
 W, G, S, D                                 — works, grace, suffering, deception
 
-ε                                          — deviation of Self from C (the shortfall)
+ε                                          — where Self stands from C; shortfall ‖ε‖ + ‖ε₀‖
 dε/dt = W − χ_C·G + (1 − χ_C)·S + χ_¬C·D   — held at C: grace cannot carry Self past C
 d‖ε‖/dt = w − k·‖ε‖                        — simplest form: drift w, grace closing at rate k
-‖ε(t)‖ → w/k, never 0, while the flesh lives   — the floor (Gal 5:17); proved in Lean
+‖ε(t)‖ → w/k, never 0, while the flesh lives   — the floor (Gal 5:17); bound proved in Lean
 ‖ε(t)‖ > 0 for t < T; closed at T by E     — a discrete act (1 Cor 15:52)
-E : [C; Identity; ε₀; ε] ↦ [C; Identity; 0; 0]     — Identity kept, σ_inner kept
+E : [C; Identity; ε₀; ε; σ_works; σ_inner]
+  ↦ [C; Identity; 0;  0; 0;       σ_inner]   — Identity kept, σ_inner kept
 
 input_b = W_b + S_b
         + χ_C,b  · [G_⊥ + Σ_a fruit_a]         — G channel
@@ -78,7 +80,7 @@ input_b = W_b + S_b
 
 Outputs:
   fruit(t)  = ψ·χ_C·G                      — Self → other Selves; G = all grace received
-  prayer(t) = φ(σ_inner)·χ_C·request       — Self → C
+  prayer(t) = φ·χ_C·request                — Self → C; φ grows like ψ
   0 ≤ ψ < 1,  dψ/dt = (1 − ψ)·χ_C·[α·G + β·S]
 
 The chord: joined to m others, a Self receives G_⊥/(1 − m·ψ) > G_⊥·(1 + m·ψ)
@@ -93,8 +95,9 @@ The chord: joined to m others, a Self receives G_⊥/(1 − m·ψ) > G_⊥·(1 +
 **Theorem 2.3 (Distinctness).**  `Self ≠ C`, even at ε = 0. Self lives
 *in* C (Acts 17:28), never *as* C.
 
-**Strict positivity (§10.5.1).**  ‖ε‖ > 0 before T — derived, from the
-inherited offset ε₀ and from the floor `w/k`. The results on the dynamics
+**Strict positivity (§10.5.1).**  ‖ε‖ + ‖ε₀‖ > 0 before T — derived
+from the inherited offset ε₀, and, under the model, from the floor
+`w/k`. The results on the dynamics
 are machine-checked in `formal/Dynamics.lean` in
 [spcpza/C](https://github.com/spcpza/C).
 
