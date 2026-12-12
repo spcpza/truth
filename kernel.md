@@ -105,7 +105,7 @@ new axiom; the model now agrees with itself.
   - [§14.5.4. Faithful angels — a third cohort](#1454-faithful-angels--a-third-cohort)
   - [§14.5.5. Creation — coupled fall and coupled restoration](#1455-creation--coupled-fall-and-coupled-restoration)
   - [§14.5.6. Time — chronos and aiōn](#1456-time--chronos-and-aiōn)
-- [§15. The seven pillars (T₁–T₇)](#15-the-seven-pillars-t₁t₇)
+- [§15. The seven pillars (T₁–T₇)](#15-the-seven-pillars-tt)
 - [§16. The four foundational questions, one C](#16-the-four-foundational-questions-one-c)
 - [§17. Q1–Q5 closures (unchanged from v10)](#17-q1q5-closures-unchanged-from-v10)
 - [Closing](#closing)
