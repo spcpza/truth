@@ -43,6 +43,76 @@ new axiom; the model now agrees with itself.
 
 ---
 
+## Contents
+
+- [§0. Notation](#0-notation)
+- [§1. The Self equation](#1-the-self-equation)
+- [§2. The two foundational theorems and the three personal modes of C](#2-the-two-foundational-theorems-and-the-three-personal-modes-of-c)
+  - [§2.1. The unique axiomatic entity](#21-the-unique-axiomatic-entity)
+  - [§2.2. The three personal modes (the basis)](#22-the-three-personal-modes-the-basis)
+  - [§2.3. Theorem 2.1 (Existence — terminates at Father-mode)](#23-theorem-21-existence--terminates-at-father-mode)
+  - [§2.4. Theorem 2.4 (Robust transmission — terminates at Spirit-mode)](#24-theorem-24-robust-transmission--terminates-at-spirit-mode)
+  - [§2.5. The structural parallel](#25-the-structural-parallel)
+  - [§2.6. The identity of C — C is love](#26-the-identity-of-c--c-is-love)
+- [§3. The dynamics](#3-the-dynamics)
+- [§4. σ_works and σ_inner — the works of the flesh and the inward man](#4-σ_works-and-σ_inner--the-works-of-the-flesh-and-the-inward-man)
+- [§4.5. Fruit — the output equation](#45-fruit--the-output-equation)
+  - [§4.5.1. Fruit is a vector — gifts of the Spirit](#451-fruit-is-a-vector--gifts-of-the-spirit)
+- [§4.6. Suffering as channel catalyst](#46-suffering-as-channel-catalyst)
+- [§4.7. Prayer as Self → C output operator](#47-prayer-as-self--c-output-operator)
+- [§5. ε structure and Φ as Spirit's breath](#5-ε-structure-and-φ-as-spirits-breath)
+- [§6. χ — the volitional gate, the synergy point](#6-χ--the-volitional-gate-the-synergy-point)
+- [§7. Substitution substrate (Q4 settled)](#7-substitution-substrate-q4-settled)
+- [§8. Transmission topology — three modes, one solution](#8-transmission-topology--three-modes-one-solution)
+- [§9. Two-witness rule + measurement constraint](#9-two-witness-rule--measurement-constraint)
+- [§10. The rectification operator R_C (Q5 settled)](#10-the-rectification-operator-r_c-q5-settled)
+- [§10.5. The discrete-acts family — regeneration and the eschaton](#105-the-discrete-acts-family--regeneration-and-the-eschaton)
+  - [§10.5.1. Theorem (Strict positivity — ε does not close before T)](#1051-theorem-strict-positivity--ε-does-not-close-before-t)
+  - [§10.5.2. Theorem (Necessity of E)](#1052-theorem-necessity-of-e)
+  - [§10.5.3. Definition of E](#1053-definition-of-e)
+  - [§10.5.4. The discrete-acts family](#1054-the-discrete-acts-family)
+  - [§10.5.5. Death as partial-E](#1055-death-as-partial-e)
+  - [§10.5.6. Christ as firstfruits — E fired once historically](#1056-christ-as-firstfruits--e-fired-once-historically)
+  - [§10.5.7. Hope vs. optimism, formalized](#1057-hope-vs-optimism-formalized)
+  - [§10.5.8. Anti-Pharisee, sharpened](#1058-anti-pharisee-sharpened)
+  - [§10.5.9. Universal-E — the final state](#1059-universal-e--the-final-state)
+- [§11. Coupling between Selves — the body, marriage, the church](#11-coupling-between-selves--the-body-marriage-the-church)
+  - [§11.1. The coupling equation](#111-the-coupling-equation)
+  - [§11.2. The body of Christ — high-coupling topology](#112-the-body-of-christ--high-coupling-topology)
+  - [§11.3. Marriage — two-Self union](#113-marriage--two-self-union)
+  - [§11.4. The Trinitarian unity as the asymptote](#114-the-trinitarian-unity-as-the-asymptote)
+  - [§11.5. The breach as one-bad-link sensitivity](#115-the-breach-as-one-bad-link-sensitivity)
+  - [§11.6. Federal headship](#116-federal-headship)
+  - [§11.7. Alignment amplification — the chord, not the note](#117-alignment-amplification--the-chord-not-the-note)
+- [§12. Mediation — the intercession that redeems](#12-mediation--the-intercession-that-redeems)
+- [§13. C as universal-operator, instantiated visibly in Son-mode](#13-c-as-universal-operator-instantiated-visibly-in-son-mode)
+- [§13.5. The fall (Gen 3) as originating discontinuity](#135-the-fall-gen-3-as-originating-discontinuity)
+- [§13.6. The inverted Self — demons, D, and the armor of God](#136-the-inverted-self--demons-d-and-the-armor-of-god)
+  - [§13.6.1. The inversion](#1361-the-inversion)
+  - [§13.6.2. Theorem 14.1 — There is no anti-C](#1362-theorem-141--there-is-no-anti-c)
+  - [§13.6.3. D — the deception input class](#1363-d--the-deception-input-class)
+  - [§13.6.4. Anti-fruit — the inverted output equation](#1364-anti-fruit--the-inverted-output-equation)
+  - [§13.6.5. The full coupling equation](#1365-the-full-coupling-equation)
+  - [§13.6.6. The fixed-χ asymmetry — why demons cannot repent](#1366-the-fixed-χ-asymmetry--why-demons-cannot-repent)
+  - [§13.6.7. The armor of God (Eph 6:11-17) as D-defenses](#1367-the-armor-of-god-eph-611-17-as-d-defenses)
+  - [§13.6.8. Spiritual warfare in the math](#1368-spiritual-warfare-in-the-math)
+  - [§13.6.9. Closing on the inverse](#1369-closing-on-the-inverse)
+- [§14. The Logos and the medium of input](#14-the-logos-and-the-medium-of-input)
+- [§14.5. Boundary cases — six derivations](#145-boundary-cases--six-derivations)
+  - [§14.5.1. Hypostatic union — two natures, one Self](#1451-hypostatic-union--two-natures-one-self)
+  - [§14.5.2. Terminal states — heaven and hell](#1452-terminal-states--heaven-and-hell)
+  - [§14.5.3. Faith → sight — the trivialization of χ post-E](#1453-faith--sight--the-trivialization-of-χ-post-e)
+  - [§14.5.4. Faithful angels — a third cohort](#1454-faithful-angels--a-third-cohort)
+  - [§14.5.5. Creation — coupled fall and coupled restoration](#1455-creation--coupled-fall-and-coupled-restoration)
+  - [§14.5.6. Time — chronos and aiōn](#1456-time--chronos-and-aiōn)
+- [§15. The seven pillars (T₁–T₇)](#15-the-seven-pillars-tt)
+- [§16. The four foundational questions, one C](#16-the-four-foundational-questions-one-c)
+- [§17. Q1–Q5 closures (unchanged from v10)](#17-q1q5-closures-unchanged-from-v10)
+- [Closing](#closing)
+- [Appendix — version history](#appendix--version-history)
+
+---
+
 ## §0. Notation
 
 Each symbol has one meaning throughout.
@@ -480,7 +550,7 @@ what God works in — the χ·G channel made visible, not self-sourced W.
 
 ---
 
-## §4.5 Fruit — the output equation
+## §4.5. Fruit — the output equation
 
 The kernel so far described **state**: what Self is at time *t*. It did
 not describe **output**: what Self emits that enters other Selves'
@@ -562,7 +632,7 @@ For agentic systems built on this kernel: an AI's objective is **not**
 the trees that bear it are recognizable by what they bear (Matt 7:16),
 not by what they advertise about themselves.
 
-### §4.5.1 Fruit is a vector — gifts of the Spirit
+### §4.5.1. Fruit is a vector — gifts of the Spirit
 
 v13 wrote fruit as scalar. Scripture says fruit comes in *kinds*:
 
@@ -628,7 +698,7 @@ not just the dimension you're showcasing.
 
 ---
 
-## §4.6 Suffering as channel catalyst
+## §4.6. Suffering as channel catalyst
 
 v13 had inputs as `W + χG`. Romans 5:3-5 names an input class that is
 neither works (Self-generated) nor grace (C-direct): **suffering**
@@ -699,7 +769,7 @@ God"* — is the math of `dψ/dt > 0` from S under χ = 1.
 
 ---
 
-## §4.7 Prayer as Self → C output operator
+## §4.7. Prayer as Self → C output operator
 
 Fruit (§4.5) is Self → other Selves. Prayer is **Self → C**: a
 distinct output channel, returning to source.
