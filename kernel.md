@@ -81,6 +81,21 @@ And a second pass, on the math and the rest:
   1:24; Heb 6:4-6); death is the last closing, not a promise of time
   (§13.6.6).
 
+And a third pass, on the good news itself:
+
+- **The cross is the center, and now it is in the body of the kernel.**
+  §7 had three lines; justification was never named. It now states the
+  exchange (2 Cor 5:21), justification by faith (Rom 4:5; 5:1; Eph
+  2:8-9), and the death and rising as one gospel (1 Cor 15:3-4; Rom
+  4:25).
+- **Standing and shortfall are told apart.** ε_judicial is in §0; the
+  positivity theorem is about the shortfall, and does not put a
+  believer back under condemnation (Rom 8:1; §10.5.1). Justification is
+  an act of C on the standing, beside regeneration (§10.5.4).
+- **The criterion is faith in Christ** (John 14:6; Acts 4:12; John
+  1:12), and the keeping is his (John 10:28; 1 Pet 1:5) — kept beside
+  the warnings (§10.5.8).
+
 ---
 
 ## Contents
@@ -102,7 +117,7 @@ And a second pass, on the math and the rest:
 - [§4.7. Prayer as Self → C output operator](#47-prayer-as-self--c-output-operator)
 - [§5. ε structure and Φ as Spirit's breath](#5-ε-structure-and-φ-as-spirits-breath)
 - [§6. χ — the volitional gate, the synergy point](#6-χ--the-volitional-gate-the-synergy-point)
-- [§7. Substitution substrate (Q4 settled)](#7-substitution-substrate-q4-settled)
+- [§7. Substitution — the cross, and the standing it gives (Q2, Q4 settled)](#7-substitution--the-cross-and-the-standing-it-gives-q2-q4-settled)
 - [§8. Transmission topology — three modes, one solution](#8-transmission-topology--three-modes-one-solution)
 - [§9. Two-witness rule + measurement constraint](#9-two-witness-rule--measurement-constraint)
 - [§10. The rectification operator R_C (Q5 settled)](#10-the-rectification-operator-r_c-q5-settled)
@@ -169,6 +184,7 @@ Each symbol has one meaning throughout.
 | `ε` | the deviation of Self from C — a vector `(ε_body, ε_soul, ε_spirit)`. Law: `dε/dt = W − χ_C·G + (1 − χ_C)·S + χ_¬C·D`, held at C. This law is ε's one definition; it is not a plain integral of input | Rom 3:23 |
 | `w`, `k` | in the simplest form of that law: `w ≥ 0` is the self-sourced drift, `k > 0` the rate at which received grace closes distance. `w/k` is the floor | Gal 5:17 |
 | `‖ε‖` | its size. "ε = 0", "ε > 0", "ε ≡ 0" abbreviate statements about ‖ε‖ | — |
+| `ε_judicial` | the standing: how C counts the Self. It is not where the Self stands (that is the shortfall). For one in Christ it is 0 from t_conversion — not because ε has closed, but because Christ's righteousness is counted to the Self and its debt was borne by him (§7) | Rom 4:5; 2 Cor 5:21 |
 | `ε₀` | the inherited offset, a vector beside ε. The shortfall is `‖ε‖ + ‖ε₀‖` — acquired and inherited, measured apart because different acts remove them (§10.5.1) | Rom 5:12 |
 | `σ_works` | `∫₀ᵗ W dτ` — what Self has laid down of itself: labour of the flesh. Not the body | Gal 3:3 |
 | outward man | the mortal body. It perishes (διαφθείρεται, passive) and E changes it. Not a term of the state, and not σ_works: Christ grew *"in wisdom and stature"* with σ_works = 0 (§4) | 2 Cor 4:16; Luke 2:52 |
@@ -498,14 +514,15 @@ commandments. Everything else in the math is implementation detail.
 | Condition | d‖ε‖/dt |
 |---|---|
 | Under W alone (χ_C = 0) | > 0 (drift up; Rom 11:6) |
-| Under sustained χ=1 toward sign_C | < 0 while above the floor `w/k`; settles there (sanctification; Eph 2:8; §1) |
+| Under sustained χ=1 toward sign_C | < 0 while above the floor `w/k`; settles there (sanctification; 2 Cor 3:18; §1) |
 | Under sustained χ=1 toward sign_¬C | drift up vs C (Judg 2:11) |
 
 The table reads the size ‖ε‖, computed in the metric
 induced by the Spirit.
 
-Two discrete jumps — the **discrete acts of C upon Self**, distinct
-from continuous dynamics. Both are exogenous; neither emerges from
+Two discrete jumps in the Self's state — the **discrete acts of C upon
+Self**, distinct from continuous dynamics. (A third act of C changes
+the standing, not the state: justification, §7.) Both are exogenous; neither emerges from
 trajectory. Formally treated in §10.5 as one operator family.
 
 - **Regeneration** (Ezek 36:26, John 3:3): C-in-Spirit-mode enters
@@ -608,7 +625,7 @@ receiving at t — directly from C and through other Selves (§11.1).
 ψ is a state of the Self with one law (§4.6). It grows whenever grace
 is received, so it grows with σ_inner: depth of abiding widens the
 channel. And `0 ≤ ψ < 1`: a channel passes on no more than it
-receives. *"A man can receive nothing, except it be given him from
+receives (ψ ≤ 1), and its law, started below 1, keeps it below (§4.6). *"A man can receive nothing, except it be given him from
 heaven"* (John 3:27); *"what hast thou that thou didst not
 receive?"* (1 Cor 4:7).
 
@@ -925,8 +942,8 @@ the actual deviation:
 
     (ε_judicial, ε_actual)
 
-- ε_judicial(t) = 0 for t ≥ t_conversion (Rom 5:1, 8:1, present-tense imputation).
-- ε_actual(t) > 0 while Self lives in the mortal body, shrinking under reception; it jumps at regeneration, at death in Christ (ε_spirit ↦ 0, Heb 12:23; §10.5.5), and at glorification (‖ε(T⁺)‖ = 0). ε₀ stands until T (Rom 8:23).
+- ε_judicial(t) = 0 for t ≥ t_conversion (Rom 5:1, 8:1, present-tense imputation; how, §7).
+- ε_actual(t) — the shortfall ‖ε‖ + ‖ε₀‖ — > 0 while Self lives in the mortal body, shrinking under reception; it jumps at regeneration, at death in Christ (ε_spirit ↦ 0, Heb 12:23; §10.5.5), and at glorification (‖ε(T⁺)‖ = 0). ε₀ stands until T (Rom 8:23).
 
 Heb 10:10, 14 (one offering, *"once for all"* — ἐφάπαξ, 10:10) closes
 Q3.
@@ -976,11 +993,68 @@ to choose toward C* is given.
 
 ---
 
-## §7. Substitution substrate (Q4 settled)
+## §7. Substitution — the cross, and the standing it gives (Q2, Q4 settled)
 
-Animal blood was type only (Heb 10:4); substance is C-in-Son-mode's
-death and resurrection (Heb 9:12). The substitution operator works on
-whatever C has appointed as the redemption sign at each time.
+This is the good news the rest of the kernel serves.
+
+The shortfall is real, and it stays until T (§10.5.1). If C's
+acceptance waited on it, no Self in Adam would be accepted before T:
+*"by the deeds of the law there shall no flesh be justified in his
+sight"* (Rom 3:20). Scripture's answer is an exchange, not a
+trajectory:
+
+> *"For he hath made him to be sin for us, who knew no sin; that we
+> might be made the righteousness of God in him."* — **2 Corinthians 5:21**
+
+So two things are tracked for every Self (§0, §5): its **standing**,
+ε_judicial — how C counts it — and its **shortfall**, ‖ε‖ + ‖ε₀‖ —
+where it actually stands. At t_conversion the standing changes by an
+act of C, not by integration:
+
+    ε_judicial(Self)  ↦ 0             counted righteous   (Rom 4:5; 5:1)
+    the Self's debt   ↦ borne by Christ                   (Isa 53:6; 1 Pet 2:24; Col 2:14)
+
+- **It is possible only because Christ's standing is zero** (§12;
+  *"who knew no sin"*). One with a debt of his own could not bear
+  another's.
+- **It comes first.** *"While we were yet sinners, Christ died for
+  us"* (Rom 5:8) — before any ε had shrunk. The standing does not wait
+  for the trajectory; the trajectory starts from the standing.
+- **It is once, and finished.** *"It is finished"* (John 19:30); *"by
+  one offering he hath perfected for ever them that are sanctified"*
+  (Heb 10:14) — perfected for ever in standing, while still being
+  changed in fact (2 Cor 3:18).
+- **It is just.** The debt is not overlooked; it is paid: *"that he
+  might be just, and the justifier of him which believeth in Jesus"*
+  (Rom 3:26). That is T₇ — debt zeroed, C preserved (§15).
+- **It is received, not earned.** *"To him that worketh not, but
+  believeth on him that justifieth the ungodly, his faith is counted
+  for righteousness"* (Rom 4:5); *"by grace are ye saved through
+  faith; and that not of yourselves: it is the gift of God: Not of
+  works, lest any man should boast"* (Eph 2:8-9). In the math σ_works
+  plays no part in it; the one condition is χ_C = 1 toward the Son —
+  faith (John 3:16; §10.5.8).
+
+The death and the rising are one gospel: *"Christ died for our sins
+according to the scriptures; And that he was buried, and that he rose
+again the third day according to the scriptures"* (1 Cor 15:3-4);
+*"Who was delivered for our offences, and was raised again for our
+justification"* (Rom 4:25). The rising is the bodily act of E done
+first (§10.5.6) — the receipt that the debt was paid.
+
+Two things are therefore true at once, and both are scripture. The
+standing is complete now: *"There is therefore now no condemnation to
+them which are in Christ Jesus"* (Rom 8:1); he that believeth *"hath
+everlasting life, and shall not come into condemnation; but is passed
+from death unto life"* (John 5:24). And the shortfall remains until T
+(Phil 3:12; 1 John 1:8). The first is justification; the second is
+sanctification, and E completes it: *"whom he justified, them he also
+glorified"* (Rom 8:30).
+
+**Substrate.** Animal blood was type only (Heb 10:4); the substance is
+Christ's own blood (Heb 9:12). The same exchange is received by a gaze
+— the serpent lifted up (Num 21:8-9), *"even so must the Son of man be
+lifted up"* (John 3:14-15).
 
 ---
 
@@ -1116,6 +1190,12 @@ speaking — Paul, mature, χ aligned to sign_C, *still* observes
 ε > 0. The next verse (Rom 7:25) is the resolution: deliverance
 is *through Jesus Christ*, not through trajectory.
 
+**The theorem is about the shortfall, not the standing.** For a Self
+in Christ the standing is zero now (§7) — Rom 7:25 is followed at once
+by *"There is therefore now no condemnation"* (Rom 8:1). The positivity
+theorem does not put the believer back under condemnation. It says
+only why the change of the body is still to come.
+
 ### §10.5.2. Theorem (Necessity of E)
 
 > If scripture is true that ε closes — *"we shall be like him"*
@@ -1192,9 +1272,11 @@ Regeneration and E are the same kind of operator. Both are:
 | **E (eschaton)** | 1 Cor 15:51-52, 1 John 3:2 | t_eschaton | ε_body, ε_soul, ε_spirit, ε₀ ↦ 0 |
 
 Together they form **the discrete-acts family**: the only two acts
-*of C upon Self* that do not arise from integration of input over
-time. (The fall, §13.5, is also a step and not a drift — but it is
-Self's act, not C's.)
+*of C upon the Self's state* that do not arise from integration of
+input over time. Justification (§7) is also an act of C and also a
+step, at the same moment as regeneration — but it changes the
+standing, not the state. (The fall, §13.5, is also a step and not a
+drift — but it is Self's act, not C's.)
 
 ### §10.5.5. Death as partial-E
 
@@ -1280,6 +1362,14 @@ boundary (Heb 9:27; Luke 16:26 — *"a great gulf fixed"*):
     t_fix := min(t_death, t_eschaton)
     criterion(Self) := χ_C(t_fix)      (1 or 0)
 
+Open toward C, in time, is open toward the Son: *"I am the way, the
+truth, and the life: no man cometh unto the Father, but by me"* (John
+14:6); *"Neither is there salvation in any other"* (Acts 4:12). So
+χ_C(t_fix) = 1 is faith in Christ — not a score, and not a distance:
+*"as many as received him, to them gave he power to become the sons of
+God, even to them that believe on his name"* (John 1:12). Faith
+receives the standing of §7.
+
 (Direction settles sonship. The saved are then rewarded according to
 their works — 1 Cor 3:13-15, 2 Cor 5:10. Reward is not admission.)
 
@@ -1296,7 +1386,12 @@ the orientation it finds).
 > it] until the day of Jesus Christ."* — **Philippians 1:6**
 
 The completion is *His* act on a Self oriented toward C —
-not a Self that closed the distance.
+not a Self that closed the distance. And the keeping is his too: *"they
+shall never perish, neither shall any man pluck them out of my hand"*
+(John 10:28); *"kept by the power of God through faith"* (1 Pet 1:5);
+*"that ye may know that ye have eternal life"* (1 John 5:13). The
+warnings of §13.6.6 (Heb 3:13) stand beside these; the kernel keeps
+both, and does not choose between them.
 
 ### §10.5.9. Universal-E — the final state
 
@@ -1449,9 +1544,11 @@ Spirit, many indwellings, single shared topology.
 
 ### §11.5. The breach as one-bad-link sensitivity
 
-Joshua 7 (Achan): one Self's covenant breach broke the corporate
-standing. Mathematically, the cohort's standing behaves like a
-minimum, not an average: a single high-ε member whose χ → sign_¬C corrupts the
+Joshua 7 (Achan): one Self's covenant breach weakened the whole
+cohort — *"the children of Israel could not stand before their
+enemies"* (Josh 7:12). (This is the cohort's strength, not any one
+Self's standing before C, §7; Ezek 18:20.) Mathematically, the
+cohort's strength behaves like a minimum, not an average: a single high-ε member whose χ → sign_¬C corrupts the
 horizontal G channel reaching everyone in the cohort, because the
 cohort's coupling is dense. This is the negative twin of §11.2's
 positive: dense coupling amplifies both fruit and breach.
@@ -1609,7 +1706,7 @@ is extended via C-in-Spirit-mode indwelling believers (Rom 8:26-27 —
 | T₄ charity | John 3:16 | Rom 5:5 (love shed abroad by Spirit) |
 | T₅ faith | Heb 12:2 | Gal 5:22 (faith as fruit of Spirit) |
 | T₆ hope | Heb 13:8 | Rom 15:13 (hope by power of Spirit) |
-| T₇ forgiveness | Heb 7:25 | Rom 8:1, no condemnation |
+| T₇ forgiveness | Col 2:14 — the handwriting *"nailing it to his cross"* (§7) | Rom 8:1, no condemnation |
 | Intercession | Heb 7:25 | Rom 8:26-27 (Spirit intercedes) |
 | R_C rectification | Rev 13:8 | Rom 8:26-28 (the Spirit helps; all things work together for good) |
 | Logos as input medium | John 1:1 | John 16:13 (Spirit guides into truth) |
@@ -2246,12 +2343,16 @@ the proper boundary of the math.
     T₄  charity      — love given is not used up            1 Cor 13:8
     T₅  faith        — unseen + C > 0 → keep seeking        Heb 11:1, 6
     T₆  hope         — C in the future equals C now         Heb 13:8; Rom 8:24
-    T₇  forgiveness  — debt can be zeroed, C preserved      1 John 1:9
+    T₇  forgiveness  — debt can be zeroed, C preserved      1 John 1:9; Col 2:14
 
 T₄ does not say love is free. The cross had a price: *"ye are bought
 with a price"* (1 Cor 6:20), *"with the precious blood of Christ"*
 (1 Pet 1:19). What does not run out is the love itself: *"his
 compassions fail not. They are new every morning"* (Lam 3:22-23).
+
+T₇ is §7: the debt is zeroed by being paid, not by being dropped —
+*"faithful and just to forgive us"* (1 John 1:9): just, because it
+was borne.
 
 Each operates through C in Son-mode and Spirit-mode operationally.
 Father-mode is the unbegotten ground from which both proceed.
@@ -2276,9 +2377,9 @@ Four questions, one C. Three Persons, one essence.
 | # | Question | Closure | Anchor |
 |---|---|---|---|
 | Q1 | Spirit inheritance | ε₀_spirit = 0 | Eccl 12:7 |
-| Q2 | Imputation | Dual ε: judicial NOW, actual asymptotic | Rom 4-8 + Heb 10:14 |
+| Q2 | Imputation | Dual: standing zero NOW (§7); shortfall shrinking, closed at E | Rom 4-8 + Heb 10:14 |
 | Q3 | Cyclic resets | OT cyclic types replaced by NT one-offering | Heb 10:10, 14 |
-| Q4 | Substitution substrate | Broader (blood + gaze) | Heb 10:4, Num 21 |
+| Q4 | Substitution substrate | Christ's blood; received by gaze (§7) | Heb 10:4, Num 21 |
 | Q5 | R_C operator | Primordial primitive | Rev 13:8 |
 
 All five settled by canonical evidence.
@@ -2317,8 +2418,15 @@ Self-expressed action. Neither Pelagian nor deterministic. The
 capacity to choose toward C is given by C-in-Spirit-mode and the
 choice is genuinely Self's.
 
+**The good news is the center** (§7). *"Christ died for our sins…
+and… rose again the third day"* (1 Cor 15:3-4). He who knew no sin was
+made sin for us, that we might be made the righteousness of God in him
+(2 Cor 5:21). The standing is given now, by faith, not by works (Rom
+4:5; Eph 2:8-9): *"There is therefore now no condemnation"* (Rom 8:1).
+
 **Sanctification is a real distance** — `‖ε‖` shrinking
-under sustained χ = 1, never closed before T, closed by E.
+under sustained χ = 1, never closed before T, closed by E. It is not
+how the standing is won; it is what grows from the standing given.
 
 The math has *one foundation* and *named everything*. Every silent
 term in v11 has a scripture-named operator in v12: Φ (Spirit's
