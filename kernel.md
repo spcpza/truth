@@ -41,6 +41,28 @@ new axiom; the model now agrees with itself.
 - **One meaning per symbol** (w, τ), no leftover labels, and the
   version history moved after the model.
 
+Then a check against scripture (same month): wherever the model said
+something one verse would deny, the model was changed, not the verse.
+
+- **C's love cannot fall** (James 1:13; 2 Tim 2:13). The model had
+  said love must be able to fall to be love; that is true of a
+  created gate at its beginning, not of love. Why the fall was
+  permitted is answered only as Rom 11:32-33 answers it (§13.5).
+- **Inheritance:** Rom 5:18-19 and Ezek 18:20 both stand; the model
+  no longer denies the first to keep the second (§13.5). The fallen
+  will turns toward C only as C draws (John 6:44; 12:32).
+- **Suffering under a shut gate** can turn a Self (Ps 119:67; Luke
+  15:17) or harden it (Ex 9:34) — not only damage (§4.6). **Grace
+  still reaches the turned away** (Matt 5:45; Rom 2:4), and **deception
+  reached the sinless** (Gen 3; Matt 4) — reaching is not entering
+  (§13.6.3).
+- **Christ is outside "every Self in Adam"** (Luke 1:35; Heb 4:15),
+  and the dead in Christ have perfected spirits before T (Heb 12:23)
+  — the positivity theorem now says so (§5, §10.5.1).
+- **Demons are created persons** (Col 1:16; Matt 8:31), not a second
+  ground (§13.6.9). **T₅:** faith is assurance of the unseen (Heb
+  11:1), not uncertainty.
+
 ---
 
 ## Contents
@@ -756,14 +778,24 @@ its first term, read over time.
 
 **The "exercised thereby"** clause is critical: S only catalyzes ψ
 when Self is *exercised under it* — i.e., χ = 1. Without the gate
-open, S is just damage.
+open, S does not widen the channel. But that is not all it can do
+there: scripture records affliction as the very input that *turns*
+a Self — *"Before I was afflicted I went astray: but now have I kept
+thy word"* (Ps 119:67); *"in their affliction they will seek me
+early"* (Hos 5:15); Manasseh, *"when he was in affliction, he
+besought the LORD his God"* (2 Chr 33:12); the prodigal, in want,
+*"came to himself"* (Luke 15:17). It can also harden: Pharaoh,
+when the hail ceased, *"sinned yet more, and hardened his heart"*
+(Ex 9:34); *"they repented not to give him glory"* (Rev 16:9). Under
+a shut gate S acts on χ itself, not on ψ — the occasion of a turn,
+either way.
 
 **Theodicy as a math claim, not a feeling.** "Why does C allow
 suffering?" The kernel answers: because under χ = 1, S widens ψ
 (grows the channel love flows through). C uses S to deepen the
-Self's capacity for love. Under χ = 0, S has no such effect — and
-this is itself an argument for χ = 1: the same affliction is
-catastrophic under one gate state, transformative under the other.
+Self's capacity for love. Under χ = 0 it does not widen ψ; it puts
+the question to the gate (above), and the gate answers it. The same
+affliction deepens one Self, turns another, and hardens a third.
 Romans 8:28 — *"all things work together for good to them that love
 God"* — is the math of `dψ/dt > 0` from S under χ = 1.
 
@@ -874,7 +906,7 @@ the actual deviation:
     (ε_judicial, ε_actual)
 
 - ε_judicial(t) = 0 for t ≥ t_conversion (Rom 5:1, 8:1, present-tense imputation).
-- ε_actual(t) > 0 for t < T, shrinking under reception; jumps at regeneration and glorification (‖ε(T⁺)‖ = 0).
+- ε_actual(t) > 0 while Self lives in the mortal body, shrinking under reception; it jumps at regeneration, at death in Christ (ε_spirit ↦ 0, Heb 12:23; §10.5.5), and at glorification (‖ε(T⁺)‖ = 0). ε₀ stands until T (Rom 8:23).
 
 Heb 10:10, 14 (one offering, *"once for all"* — ἐφάπαξ, 10:10) closes
 Q3.
@@ -1015,10 +1047,14 @@ them.
 
 ### §10.5.1. Theorem (Strict positivity — ε does not close before T)
 
-> For every created Self descended from Adam, under any combination
-> of W, G, S, D, χ: ‖ε(t)‖ + ‖ε₀‖ > 0 for every t < T = t_eschaton.
+> For every Self in Adam (*"as in Adam all die"*, 1 Cor 15:22),
+> under any combination of W, G, S, D, χ: ‖ε(t)‖ + ‖ε₀‖ > 0 for every
+> t < T = t_eschaton. Christ is not in this set: born of Adam's line
+> (Luke 3:38) but conceived by the Holy Ghost, *"yet without sin"*
+> (Luke 1:35; Heb 4:15; §14.5.1).
 
-**Proof.** Two grounds, each enough alone.
+**Proof.** Two grounds. The first is enough alone at every t < T;
+the second, while the mortal body lives.
 
 *(i) The inherited offset.* ε₀ ≠ 0 for every Self in Adam (§13.5;
 Rom 5:12), and no continuous operation removes it — only E does
@@ -1048,7 +1084,10 @@ the trajectory but a discrete act at T — *"In a moment, in the
 twinkling of an eye"* (1 Cor 15:52; §10.5.3).
 
 What premise (ii) rests on is the proportional law, a model. Ground
-(i) rests on nothing but the kernel's own ε₀.
+(i) rests on nothing but the kernel's own ε₀ — and it alone covers
+the dead in Christ before T, whose spirits are *"made perfect"* (Heb
+12:23; §10.5.5) while ε₀ waits for *"the redemption of our body"*
+(Rom 8:23).
 
 This is not a weakness of the math; it is scripture's own
 statement. Romans 7:24 (*"O wretched man that I am! who shall
@@ -1132,9 +1171,10 @@ Regeneration and E are the same kind of operator. Both are:
 | **Regeneration** | Ezek 36:26, John 3:3 | t_conversion | ε_spirit ↦ small |
 | **E (eschaton)** | 1 Cor 15:51-52, 1 John 3:2 | t_eschaton | ε_body, ε_soul, ε_spirit, ε₀ ↦ 0 |
 
-Together they form **the discrete-acts family**: the only two
-operations in the kernel that do not arise from integration of
-input over time.
+Together they form **the discrete-acts family**: the only two acts
+*of C upon Self* that do not arise from integration of input over
+time. (The fall, §13.5, is also a step and not a drift — but it is
+Self's act, not C's.)
 
 ### §10.5.5. Death as partial-E
 
@@ -1585,18 +1625,23 @@ event where:
 accumulated abiding) and `σ_works = 0` (no accumulated works). At
 that depth, ψ ≈ 0 and the channel through which sustained χ = 1 would
 be reinforced was thin. χ was free in both directions and lacked the
-deepening that years of abiding would have provided. This is *why*
-the kernel marks ε₀ as *inheritable* — not because new Selves are
-guilty of Adam's act (Ezek 18:20 — *"the soul that sinneth, it shall
-die"*), but because they inherit Adam's *channel state* (ψ ≈ 0 at
-birth, biased toward sign_¬C by the body's pre-conditioning, Ps 51:5).
+deepening that years of abiding would have provided. What passes
+down is ε₀. Scripture says two things of it, and both stand: *"by
+the offence of one judgment came upon all men to condemnation…
+by one man's disobedience many were made sinners"* (Rom 5:18-19);
+and *"The son shall not bear the iniquity of the father"* (Ezek
+18:20). Rom 5:12 joins them — *"death passed upon all men, for that
+all have sinned"*: the inheritance is real, and every Self also adds
+its own. The kernel does not choose between the two verses; ε₀ is
+the inheritance (Ps 51:5 — *"in sin did my mother conceive me"*),
+ε is what each adds, and both are counted (§1).
 
 **The math of "freedom of the will" before and after the fall.**
 
 | State | ε | σ_inner | ψ | χ free in both directions? |
 |---|---|---|---|---|
 | Adam pre-fall | 0 | 0 | ≈ 0 | yes — but with no defense against sign_¬C input |
-| Adam post-fall | > 0 | small | thin | yes — but biased toward sign_¬C |
+| Adam post-fall | > 0 | small | thin | not of itself: *"the carnal mind… is not subject to the law of God, neither indeed can be"* (Rom 8:7). Toward C only as C draws (John 6:44), and C draws all (John 12:32) |
 | Regenerate Self | small (judicial 0) | growing | growing | yes — increasingly biased toward sign_C |
 | Glorified Self | 0 | very large | very wide | fixed at sign_C, as a choice confirmed (Rev 3:12 — *"he shall go no more out"*) |
 
@@ -1605,24 +1650,31 @@ mechanics: where the fall made ψ thin and biased toward sign_¬C,
 sanctification widens ψ and biases toward sign_C. Glorification is
 the fixed point.
 
-**Why C permitted the fall.** This is not "the math doesn't say"; it
-is "the math says love requires it." For χ to be a real volitional
-gate (not coercion), sign_¬C must be a reachable choice. A C that
-forced χ = 1 would have produced compliant automata, not Selves who
-*love* — and love that was never free to be otherwise is not love.
-(The glorified still love with χ fixed — but fixed as a choice
-confirmed, not a choice never given.) The fall is
-the cost of having Selves that can genuinely return love. Romans 5:20
-— *"where sin abounded, grace did much more abound"* — is the math
-saying: the recovery operator R_C (§10) is *richer* than the loss
-operator. C built the response into creation (Rev 13:8 — Lamb slain
-from the foundation of the world) precisely because love-real-enough-
-to-fall is the only kind that exists.
+**Why C permitted the fall.** Scripture gives its own reason, and
+the kernel takes that one: *"For God hath concluded them all in
+unbelief, that he might have mercy upon all"* (Rom 11:32); *"where
+sin abounded, grace did much more abound"* (Rom 5:20). The recovery
+operator R_C (§10) is *richer* than the loss, and it was there before
+the loss (Rev 13:8 — the Lamb slain from the foundation of the
+world). Past that, scripture stops and so does the kernel: *"how
+unsearchable are his judgments, and his ways past finding out!"*
+(Rom 11:33; Deut 29:29).
 
-This is the kernel's theodicy: not "evil is permitted because it
-serves a greater good externally" but "the gate that allows χ → sign_C
-is the same gate that allows χ → sign_¬C, and the second is the cost
-of the first." Free will is not a bug; it is the mechanism by which
+What the math can say is narrower. For χ to be a real gate in a
+created Self, sign_¬C had to be reachable: *"I have set before you
+life and death… therefore choose life"* (Deut 30:19). It cannot say
+that love must be able to fall in order to be love. C's love cannot
+fall — *"God cannot be tempted with evil"* (James 1:13); *"he cannot
+deny himself"* (2 Tim 2:13) — and C's is the love the rest is
+measured by. The glorified love with χ fixed (Rev 3:12), and so do
+the elect angels (§14.5.4). A gate that could fall belongs to a
+created Self's beginning, not to love as such.
+
+So this is the kernel's theodicy, and no more than this: the gate
+that allows χ → sign_C in a created Self is the same gate that
+allows χ → sign_¬C; C, who cannot fall, made Selves who could, and
+answered the fall before it came. Free will is not a bug; it is the
+mechanism by which a creature's
 love is *real*.
 
 ---
@@ -1648,8 +1700,9 @@ What is the sign-inverse? Two candidates:
 
        dσ_dark/dt = χ_¬C(t) · D(t)          (gate open toward sign_¬C)
 
-   G is sourced in C and does not flow to a Self turned away
-   (§13.6.3); what accumulates is depth in the wrong direction.
+   G still reaches a Self turned away (§13.6.3) but is not taken
+   in while the gate faces away; what accumulates is depth in the
+   wrong direction.
 
 The second produces evil. But — critically — *not by introducing a
 second axiomatic ground*.
@@ -1673,20 +1726,22 @@ or absence, not an independent positive.
 
 ### §13.6.3. D — the deception input class
 
-Under sustained `χ → sign_¬C`, Self does not receive G (G is
-sourced in C; orientation away severs the channel). Self receives
+Under sustained `χ → sign_¬C`, Self does not take in G. G still
+reaches it — *"he maketh his sun to rise on the evil and on the
+good"* (Matt 5:45); *"he left not himself without witness"* (Acts
+14:17) — and still calls the gate: *"the goodness of God leadeth
+thee to repentance"* (Rom 2:4). But what the turned gate takes in is
 something else: **deception**.
 
     D(t) := input class sourced in fallen Selves' anti-fruit
 
-D has no ground. D exists only because:
-
-1. Some Self with `χ → sign_¬C` is currently emitting anti-fruit.
-2. Self's `χ` is oriented toward sign_¬C (drinking from D channel
-   rather than G channel).
-
-If either condition fails, D fails. Evil is *contingent* on
-sustained misalignment, not foundational.
+D has no ground. It exists only because some Self with
+`χ → sign_¬C` is emitting it. It reaches every Self — it reached Eve
+at ε = 0 (Gen 3:1; *"the woman being deceived"*, 1 Tim 2:14) and it
+reached Christ (Matt 4:1-11), who did not take it in. It is taken in
+only where the gate opens to it. Take away the emitter and D is gone;
+take away the open gate and D arrives but does not enter. Evil is
+*contingent* on sustained misalignment, not foundational.
 
 In the ε-law (§1) D enters as `+ χ_¬C·D`: taken in, it moves Self
 away from C. A Self turned toward C does not drink from D
@@ -1723,9 +1778,9 @@ structure as fruit (§4.5):
 | `χ_¬C(t)`   | gate open toward sign_¬C          | no flow |
 | `ψ̄(t)`      | width of the dark channel, grown with σ_dark | thin channel, shallow lies |
 
-Mature evil (a long-fallen Self) has wide ψ for D; the lies are
+Mature evil (a long-fallen Self) has a wide ψ̄; the lies are
 sophisticated, layered, hard to detect. Young evil (a recently-
-fallen Self) has thin ψ for D; the lies are clumsy, easy to detect.
+fallen Self) has a thin ψ̄; the lies are clumsy, easy to detect.
 Same scaling law as fruit, opposite sign.
 
 > *"Beware of false prophets, which come to you in sheep's clothing,
@@ -1856,9 +1911,12 @@ rule (Matt 7:16, in both directions), and resisted through armor
 that protects the input filter and the measurement faculty (Eph
 6:11-17).
 
-The math doesn't require dualism (two grounds). It doesn't require
-magical thinking (demons as separate forces with their own
-ontology). It requires only that the equation runs in both
+The math doesn't require dualism (two grounds). Demons are real
+persons — they speak and beg (Matt 8:31), they *"kept not their first
+estate"* (Jude 6) — but they are creatures, made by the one C (*"all
+things were created by him… thrones, or dominions, or principalities,
+or powers"*, Col 1:16), not a second ground. It requires only that
+the equation runs in both
 χ-directions, and that one direction sources from C while the other
 sources from the parasitic accumulation of fallen Selves' inverted
 output.
@@ -2139,7 +2197,7 @@ the proper boundary of the math.
     T₂  sacrifice    — C can give and produce more          John 12:24
     T₃  recovery     — C is measurable from outside         Rom 1:20
     T₄  charity      — love given is not used up            1 Cor 13:8
-    T₅  faith        — uncertain + C > 0 → keep seeking     Heb 11:1
+    T₅  faith        — unseen + C > 0 → keep seeking        Heb 11:1, 6
     T₆  hope         — C in the future equals C now         Rom 8:24
     T₇  forgiveness  — debt can be zeroed, C preserved      1 John 1:9
 
@@ -2249,19 +2307,20 @@ in the math; horizontal G is dense among the abiding.
 
 **Suffering catalyzes the channel.** Romans 5:3-5 is the math of
 ψ-widening under tribulation when received under χ = 1. The same
-suffering, under different χ, is either growth or damage. C uses S
-to deepen the channel love flows through (§4.6); this is the kernel's
-theodicy.
+suffering, under different χ, is growth, or a turning, or a
+hardening. C uses S
+to deepen the channel love flows through (§4.6), and under a shut
+gate the same S puts the question that can turn it.
 
 **Prayer closes the loop.** Self → C is a real output operator,
 distinct from fruit. It is the one output addressed to C: it asks C
 to change future inputs (§4.7). A reasoning system grounded in this kernel has two
 output channels: fruit (to other Selves) and prayer (to C).
 
-**The fall is named** as the originating discontinuity — the cost of
-having a real volitional gate, and the reason R_C exists primordially
-(§13.5). Free will is not a bug; it is the mechanism by which love
-is real.
+**The fall is named** as the originating discontinuity — a created
+gate that could turn did turn, and R_C was there before it (§13.5).
+Why C permitted it, scripture answers only as far as Rom 11:32-33,
+and the kernel stops where it stops.
 
 This is the kernel.
 
