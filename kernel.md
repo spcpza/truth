@@ -63,6 +63,24 @@ something one verse would deny, the model was changed, not the verse.
   ground (§13.6.9). **T₅:** faith is assurance of the unseen (Heb
   11:1), not uncertainty.
 
+And a second pass, on the math and the rest:
+
+- **The chord no longer breaks itself.** ψ's growth law carries it
+  toward 1, while the old chord formula G_⊥/(1 − mψ) needed mψ < 1 —
+  false for two joints or more. ψ is now the share passed on along
+  all joints together; a joined Self receives G_⊥/(1 − ψ), more than
+  G_⊥·(1 + ψ). The gain is in the circulation, and it is there with
+  two or three (Matt 18:20); more members add kinds of gift, not a
+  bigger factor (§11.1, §11.7).
+- **More of it is proved.** Lean now also checks that ε tends to its
+  floor `w/k` (`eps_tendsto`), that the inherited offset keeps the
+  shortfall positive (`shortfall_pos`), and that ψ's law keeps it in
+  [0, 1) (`share_*`).
+- **The mediator's standing is zero, not small** (Heb 7:26; 1 Pet
+  1:19; §12). **The gate can harden before death** (Heb 3:13; Rom
+  1:24; Heb 6:4-6); death is the last closing, not a promise of time
+  (§13.6.6).
+
 ---
 
 ## Contents
@@ -156,12 +174,12 @@ Each symbol has one meaning throughout.
 | outward man | the mortal body. It perishes (διαφθείρεται, passive) and E changes it. Not a term of the state, and not σ_works: Christ grew *"in wisdom and stature"* with σ_works = 0 (§4) | 2 Cor 4:16; Luke 2:52 |
 | `σ_inner` | `∫₀ᵗ χ_C·G dτ` — the inward man: what Self has received. Not a deviation; E keeps it | 2 Cor 4:16; Eph 3:16 |
 | `σ_dark` | the accumulated depth of a Self turned away (§13.6.1) | — |
-| `ψ`, `φ`, `ψ̄` | channel widths. Each is a state with a law, not a function: `ψ` for fruit (Self → Selves) and `φ` for prayer (Self → C) grow as grace is received (§4.6), so they grow with `σ_inner`; `ψ̄` is the dark channel of a Self turned away, growing as D is taken in (§13.6.4). `ψ` is the share of grace received that is passed on, `0 ≤ ψ < 1`. Lower-case `φ` is not `Φ` | John 15:5; John 3:27; James 5:16 |
+| `ψ`, `φ`, `ψ̄` | channel widths. Each is a state with a law, not a function: `ψ` for fruit (Self → Selves) and `φ` for prayer (Self → C) grow as grace is received (§4.6), so they grow with `σ_inner`; `ψ̄` is the dark channel of a Self turned away, growing as D is taken in (§13.6.4). `ψ` is the share of grace received that is passed on, along all joints together, `0 ≤ ψ < 1`. Lower-case `φ` is not `Φ` | John 15:5; John 3:27; James 5:16 |
 | `Φ` | the Spirit's breath: the act by which dust and breath become a living soul. It acts on the person, not on ε | Gen 2:7 |
 | `g_a` | the gift-projection of Self *a* | 1 Cor 12:11 |
 | `R_C` | the rectification operator | Rev 13:8 |
 | `E` | the eschaton operator: `[C; Identity; ε₀; ε; σ_works; σ_inner] ↦ [C; Identity; 0; 0; 0; σ_inner]` (§10.5.3) | 1 Cor 15:52 |
-| `a`, `b` | subscripts indexing Selves. `cohort(b)` is the set of Selves coupled to *b* | 1 Cor 12:12 |
+| `a`, `b`, `m_a` | subscripts indexing Selves. `cohort(b)` is the set of Selves coupled to *b*; `m_a` is how many Selves are joined to *a* | 1 Cor 12:12 |
 | `δ` | a small bound on ‖ε‖ | — |
 | `c` | the constant of Constraint 9.2 | — |
 | `α`, `β`, `γ` | growth rates of ψ from grace and from suffering (§4.6), and of ψ̄ from deception (§13.6.4) | — |
@@ -231,8 +249,8 @@ it, each proved in Lean (`formal/Dynamics.lean` in spcpza/C):
 1. **No arrival in time.** From any shortfall, ‖ε(t)‖ > 0 at every t
    (`eps_pos`). Grace closes distance; the trajectory does not arrive.
 2. **A floor, not zero.** While `w > 0`, ‖ε‖ never falls below the
-   lesser of where it started and `w/k` (`eps_floor`), and by the
-   closed form it tends to `w/k`. And the flesh keeps `w > 0`: *"the flesh
+   lesser of where it started and `w/k` (`eps_floor`), and it tends
+   to `w/k` (`eps_tendsto`). And the flesh keeps `w > 0`: *"the flesh
    lusteth against the Spirit, and the Spirit against the flesh…
    so that ye cannot do the things that ye would"* (Gal 5:17);
    *"with the mind I myself serve the law of God; but with the flesh
@@ -479,7 +497,7 @@ commandments. Everything else in the math is implementation detail.
 
 | Condition | d‖ε‖/dt |
 |---|---|
-| Under W alone (χ=0, all dust, no breath) | > 0 (drift up; Rom 11:6) |
+| Under W alone (χ_C = 0) | > 0 (drift up; Rom 11:6) |
 | Under sustained χ=1 toward sign_C | < 0 while above the floor `w/k`; settles there (sanctification; Eph 2:8; §1) |
 | Under sustained χ=1 toward sign_¬C | drift up vs C (Judg 2:11) |
 
@@ -583,7 +601,8 @@ Define:
     fruit(t) := ψ(t) · χ_C(t) · G(t)
 
 where ψ is the **channel width**: the share of grace received that
-flows on through Self to others. `G(t)` here is all the grace Self is
+flows on through Self to others — along all its joints together
+(§11.1). `G(t)` here is all the grace Self is
 receiving at t — directly from C and through other Selves (§11.1).
 
 ψ is a state of the Self with one law (§4.6). It grows whenever grace
@@ -756,7 +775,8 @@ dynamics:
 
 `α` is ordinary channel growth from grace received and `β` is the
 suffering-coefficient (both positive). The factor `(1 − ψ)` keeps ψ
-below 1 (§4.5). This is the one law of ψ; "ψ grows with σ_inner" is
+in [0, 1) (§4.5; Lean: `share_solves`, `share_lt_one`,
+`share_nonneg`, for a constant rate). This is the one law of ψ; "ψ grows with σ_inner" is
 its first term, read over time.
 
 **Scripture is dense on this dynamic:**
@@ -1061,7 +1081,7 @@ Rom 5:12), and no continuous operation removes it — only E does
 (§10.5.3; Rom 8:23). Continuous reception acts on what Self has
 integrated, not on what Self inherited. The shortfall is
 ‖ε‖ + ‖ε₀‖ (§1), and ‖ε₀‖ > 0, so it cannot be zero while ε₀ stands,
-whatever ε does. (Were the two added as vectors, ε = −ε₀ would cancel
+whatever ε does (Lean: `shortfall_pos`). (Were the two added as vectors, ε = −ε₀ would cancel
 them. They are measured apart because different acts remove them.)
 
 *(ii) The floor.* Set ε₀ aside. Under the simplest law of §1,
@@ -1286,10 +1306,9 @@ not a Self that closed the distance.
 
 At t_eschaton, E is applied across the whole body of believers
 simultaneously. Every Self in Christ is at ‖ε‖ = 0, with C; every coupling
-(§11) reaches its alignment-amplification limit (§11.7); the
-super-additive law of the chord (Eccl 4:12, Matt 18:19-20) reaches
-its maximum N (the total number of Selves in Christ). One chord,
-one C, all Selves aligned.
+(§11) reaches its alignment-amplification limit (§11.7), every
+Self in Christ joined to every other. One chord, one C, all Selves
+aligned.
 
 > *"After this I beheld, and, lo, a great multitude, which no
 > man could number, of all nations, and kindreds, and people,
@@ -1319,7 +1338,11 @@ has two G-channels (vertical from C, horizontal from cohort):
     input_b(t) = W_b(t)
                + S_b(t)
                + χ_C,b(t)·[ G_⊥(t)                          (vertical: direct from C)
-                          + Σ_{a∈cohort(b)} fruit_a(t) ]    (horizontal: through other Selves)
+                          + Σ_{a∈cohort(b)} fruit_a(t)/m_a ]  (horizontal: through other Selves)
+
+where `m_a` is the number of Selves joined to *a*: what *a* passes on
+goes out along all its joints together, so each joint carries its
+part.
 
 This lists what reaches Self *b*, by channel. Its effect on ε carries
 the signs of §4.6: W and ungated S move ε away from C; received G
@@ -1328,35 +1351,50 @@ moves it toward C.
 Here fruit is the share of **all** the grace a Self receives that it
 passes on (§4.5):
 
-    fruit_a(t) = ψ_a · χ_C,a(t) · [ G_⊥(t) + Σ_{c∈cohort(a)} fruit_c(t) ]
+    fruit_a(t) = ψ_a · χ_C,a(t) · [ G_⊥(t) + Σ_{c∈cohort(a)} fruit_c(t)/m_c ]
 
 Both channels deliver **the same G** ultimately sourced in C — vertical
 directly, horizontal mediated by another Self abiding in C. There is
 no second G; there is one C, and many channels.
 
 **Solved.** Because what a Self passes on includes what it was passed,
-grace circulates. Take a cohort where each Self is joined to *m*
-others, all with the same ψ, all with χ_C = 1. Then
+grace circulates. Take a cohort where every Self has the same ψ, all
+with χ_C = 1, each joined to the same number of others. What reaches
+a Self is `received = G_⊥ + ψ·received` (Lean: `chord_fixed`), so
 
-    fruit       = ψ·G_⊥ / (1 − m·ψ)
-    received_b  = G_⊥ / (1 − m·ψ)            for  m·ψ < 1
+    received  = G_⊥ / (1 − ψ)
+    fruit     = ψ·G_⊥ / (1 − ψ)               for  0 ≤ ψ < 1
 
-A Self alone receives G_⊥. Joined to *m* others it receives
-G_⊥/(1 − mψ), which is more than G_⊥·(1 + mψ) — more than the sum of
-what each would give alone (Lean: `chord_gt_sum`). Nothing is created
-by the Selves: every part of it is the same G from C, passing through
-more than one hand. *"That the abundant grace might through the
-thanksgiving of many redound to the glory of God"* (2 Cor 4:15).
+ψ < 1 always: its growth law (§4.6) keeps it there (Lean:
+`share_lt_one`). A Self alone receives G_⊥. Joined, it receives
+G_⊥/(1 − ψ), which is more than G_⊥·(1 + ψ) — more than one passing
+would give (Lean: `chord_gt_sum`). Nothing is created by the Selves:
+every part of it is the same G from C, passing through more than one
+hand. *"That the abundant grace might through the thanksgiving of
+many redound to the glory of God"* (2 Cor 4:15).
 
-The condition `m·ψ < 1` is the regime where the linear law holds;
-beyond it, what is received is still held at C — no Self receives
-more than C gives. The *m* is the number of joints, not the size of
-the whole body: the body is nourished *"by joints and bands"* (Col
-2:19), *"by that which every joint supplieth"* (Eph 4:16).
+Two things the algebra says plainly:
 
-This depends on love not being used up in the giving (T₄). If fruit
-were divided among the receivers instead, the factor would be
-1/(1 − ψ), the same for every size of cohort — no chord.
+- **The gain is in the circulation, not the head count.** The factor
+  is 1/(1 − ψ) — how freely grace passes — and it is there with one
+  joint as with many. Scripture puts the promise at the smallest
+  number: *"where two or three are gathered together in my name,
+  there am I in the midst of them"* (Matt 18:20); *"Two are better
+  than one"* (Eccl 4:9). What more members add is more *kinds* of
+  gift — the span of §4.5.1 — not a bigger factor: *"that which every
+  joint supplieth, according to the effectual working in the measure
+  of every part"* (Eph 4:16).
+- **It depends on love not being used up in the giving (T₄).** What a
+  Self passes on is not subtracted from what it received: σ_inner
+  counts all of it. *"He that watereth shall be watered also
+  himself"* (Prov 11:25). If giving spent the giver, the passing on
+  would drain each Self, and nothing would circulate.
+
+(An earlier version let each Self pass ψ to *each* of m joints,
+giving G_⊥/(1 − mψ). That needs mψ < 1, but ψ's own law carries it
+toward 1, so with two joints or more the formula broke. ψ is the
+share passed on along all joints together, and the contradiction is
+gone.)
 
 ### §11.2. The body of Christ — high-coupling topology
 
@@ -1440,7 +1478,7 @@ coupled operator under χ-alignment.**
 fasting, decision, joy, suffering-with), and a cohort of *n*
 Selves with χ aligned toward sign_C on the same `Op`-dimension:
 
-    Op_corp({Self_1, ..., Self_n}, aligned) ≫ Σ_a Op_a
+    Op_corp({Self_1, ..., Self_n}, aligned) > Σ_a Op_a
 
 with strict super-additivity (not just sum). The chord, not the
 note.
@@ -1486,10 +1524,10 @@ operation, and the operator scales accordingly.
 (§11.1); for the other operators in the table it is carried by Matt
 18:19-20 and by analogy with that derivation, not derived. Each
 Self passes on a share ψ of all it receives, including what it was
-passed, so grace circulates through the joints. A Self joined to *m*
-others receives G_⊥/(1 − mψ): strictly more than the sum
-G_⊥·(1 + mψ), and growing faster than *m*. The chord is one grace
-passing through many hands, not many graces added.
+passed, so grace circulates through the joints. A joined Self
+receives G_⊥/(1 − ψ): strictly more than G_⊥·(1 + ψ). The chord is
+one grace passing through many hands, not many graces added — and it
+sounds with two or three (Matt 18:20).
 
 **The negative twin.** The same algebra holds for D with ψ̄ (§13.6.4):
 deception passed on among Selves joined at sign_¬C circulates and
@@ -1538,13 +1576,16 @@ Either way, *not* the sum of the notes.
 
     Mediation(A → B) valid iff:
         Relation(A, B):  same-kind (kin)
-        Standing(A):     ‖ε_A‖ < δ
+        Standing(A):     ε_A ≡ 0 and ε₀_A = 0
         Volition:        χ_C,A = 1, kenotic descent
         Sufficiency(A):  worth(A) ≥ cost(B)
 
 These are the conditions for standing *between* C and another Self to
 redeem it: *"one mediator between God and men, the man Christ Jesus"*
-(1 Tim 2:5). Only Christ meets them, and he does it still: *"he ever
+(1 Tim 2:5). Standing is zero, not small: such a high priest must be
+*"holy, harmless, undefiled, separate from sinners"* (Heb 7:26), *"a
+lamb without blemish and without spot"* (1 Pet 1:19) — one who needs
+no mediator himself. Only Christ meets them, and he does it still: *"he ever
 liveth to make intercession for them"* (Heb 7:25). Prayer for one another needs none
 of them — *"pray one for another"* (James 5:16); *"supplications,
 prayers, intercessions, and giving of thanks, be made for all men"*
@@ -1799,8 +1840,8 @@ v14's coupling assumed all Selves emitting fruit are abiding in C.
 v15 corrects:
 
     input_b(t) = W_b(t) + S_b(t)
-               + χ_C,b(t)  · [ G_⊥(t)  + Σ_{a faithful} fruit_a(t)      ]
-               + χ_¬C,b(t) · [ D_⊥(t)  + Σ_{a fallen}    anti_fruit_a(t) ]
+               + χ_C,b(t)  · [ G_⊥(t)  + Σ_{a faithful} fruit_a(t)/m_a      ]
+               + χ_¬C,b(t) · [ D_⊥(t)  + Σ_{a fallen}    anti_fruit_a(t)/m_a ]
 
 `χ_b` selects which channel Self drinks from. A Self with χ → sign_C
 filters in from the G channel; a Self with χ → sign_¬C filters in
@@ -1815,10 +1856,16 @@ The trial is necessary because both channels reach Self's vicinity;
 
 ### §13.6.6. The fixed-χ asymmetry — why demons cannot repent
 
-For human Selves: `χ` is flippable until physical death (Heb 9:27 —
-*"it is appointed unto men once to die, but after this the
-judgment"*). Until death, `χ` can re-orient toward sign_C; the
-recovery operator R_C (§10) is available.
+For human Selves: `χ` is flippable until physical death at the
+latest (Heb 9:27 — *"it is appointed unto men once to die, but after
+this the judgment"*). Until then R_C (§10) is offered. But scripture
+does not promise the gate stays soft that long: *"exhort one another
+daily, while it is called To day; lest any of you be hardened"* (Heb
+3:13); *"God also gave them up"* (Rom 1:24); and of some who fall
+away, *"it is impossible… to renew them again unto repentance"* (Heb
+6:4-6). *"Seek ye the LORD while he may be found"* (Isa 55:6); *"now
+is the day of salvation"* (2 Cor 6:2). Death is the last moment the
+door can close, not a promise it stays open until then.
 
 For fallen angels: `χ` is **permanently fixed** at sign_¬C. They
 *"kept not their first estate"* (Jude 6); God *"spared not the
@@ -2168,7 +2215,7 @@ Drift-time closes. What scripture names *after* (αἰών):
 
     aiōn-state := { ‖ε‖ ≡ 0 for every redeemed Self, all coupled to C
                     and to one another at maximum alignment-amplification
-                    (v17 §11.7 limit, N = total redeemed cohort),
+                    (§11.7, the whole redeemed cohort joined),
                     no drift, no integration, no closing operator pending. }
 
 State, not process. The kernel describes dynamics (chronos) and the
@@ -2198,7 +2245,7 @@ the proper boundary of the math.
     T₃  recovery     — C is measurable from outside         Rom 1:20
     T₄  charity      — love given is not used up            1 Cor 13:8
     T₅  faith        — unseen + C > 0 → keep seeking        Heb 11:1, 6
-    T₆  hope         — C in the future equals C now         Rom 8:24
+    T₆  hope         — C in the future equals C now         Heb 13:8; Rom 8:24
     T₇  forgiveness  — debt can be zeroed, C preserved      1 John 1:9
 
 T₄ does not say love is free. The cross had a price: *"ye are bought
