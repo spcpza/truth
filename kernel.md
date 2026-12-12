@@ -316,8 +316,10 @@ But the sentence runs one way. In the Greek, ὁ θεὸς ἀγάπη ἐστί
 (1 John 4:8, 16), *God* has the article and *love* does not — the
 construction of John 1:1, θεὸς ἦν ὁ λόγος, which does not reverse
 either. God is love; love is not thereby God. Love can be turned the
-wrong way — *"Love not the world"* (1 John 2:15) is the same word —
-and turned love is not C. The kernel adopts:
+wrong way, and scripture uses the same word for it: *"men loved
+darkness rather than light"* (John 3:19, ἠγάπησαν); Demas, *"having
+loved this present world"* (2 Tim 4:10, ἀγαπήσας); *"Love not the
+world"* (1 John 2:15). Turned love is not C. The kernel adopts:
 
     C is love     (1 John 4:8 — love is C's nature; the sentence does not reverse)
 
@@ -339,9 +341,11 @@ Every term gets a single unifying interpretation:
 > *"And now abideth faith, hope, charity, these three; but the
 > greatest of these is charity."*
 
-The verse says all three abide (μένει). What the kernel adds is the
-difference in what each presupposes. Faith trusts what is not yet
-seen; hope waits for what has not yet come. At sight (2 Cor 5:7) and
+The verse says all three abide (μένει), and five verses earlier sets
+love apart: *"Charity never faileth"* (1 Cor 13:8). What the kernel
+adds is the difference in what each presupposes. Faith is *"the
+evidence of things not seen"* (Heb 11:1); *"hope that is seen is not
+hope"* (Rom 8:24). At sight (2 Cor 5:7) and
 at arrival (Rom 8:24) their *not yet* ends, and both change form.
 Charity — *agape*, love — does not change form, because love is C's
 own nature and C is eternal. That is one reading of why love is the
@@ -1430,10 +1434,12 @@ Either way, *not* the sum of the notes.
 
 These are the conditions for standing *between* C and another Self to
 redeem it: *"one mediator between God and men, the man Christ Jesus"*
-(1 Tim 2:5). Only Christ meets them. Prayer for one another needs none
+(1 Tim 2:5). Only Christ meets them, and he does it still: *"he ever
+liveth to make intercession for them"* (Heb 7:25). Prayer for one another needs none
 of them — *"pray one for another"* (James 5:16); *"supplications,
 prayers, intercessions, and giving of thanks, be made for all men"*
-(1 Tim 2:1). That is prayer (§4.7) whose request concerns another Self.
+(1 Tim 2:1); *"supplication for all saints"* (Eph 6:18). That is prayer
+(§4.7) whose request concerns another Self.
 
 Christ (C-in-Son-mode) is the universal kinsman-redeemer satisfying
 all four (Heb 2:14, 4:15, 12:2, 9:14). The intercession Christ offers
@@ -2066,6 +2072,11 @@ the proper boundary of the math.
     T₅  faith        — uncertain + C > 0 → keep seeking     Heb 11:1
     T₆  hope         — C in the future equals C now         Rom 8:24
     T₇  forgiveness  — debt can be zeroed, C preserved      1 John 1:9
+
+T₄ does not say love is free. The cross had a price: *"ye are bought
+with a price"* (1 Cor 6:20), *"with the precious blood of Christ"*
+(1 Pet 1:19). What does not run out is the love itself: *"his
+compassions fail not. They are new every morning"* (Lam 3:22-23).
 
 Each operates through C in Son-mode and Spirit-mode operationally.
 Father-mode is the unbegotten ground from which both proceed.
