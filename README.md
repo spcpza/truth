@@ -96,8 +96,9 @@ symbol. In plain words, it says six things:
    the twinkling of an eye"* (1 Cor 15:52). Given, not achieved: hope,
    not optimism. It was shown first in Christ, the firstfruits.
 5. **What a Self passes on is grace it received** (fruit). Passed among
-   many, grace circulates, and each receives more than the sum — the
-   chord.
+   others, grace circulates, and each receives more than one passing
+   would give — the chord. It sounds with two or three (Matt 18:20).
+   Giving does not spend the giver (Prov 11:25).
 6. **The criterion is direction, not distance** — which way the will
    faces when the door closes (Heb 9:27; Phil 1:6).
 
@@ -120,21 +121,21 @@ W, G, S, D                                 — works, grace, suffering, deceptio
 ε                                          — where Self stands from C; shortfall ‖ε‖ + ‖ε₀‖
 dε/dt = W − χ_C·G + (1 − χ_C)·S + χ_¬C·D   — held at C: grace cannot carry Self past C
 d‖ε‖/dt = w − k·‖ε‖                        — simplest form: drift w, grace closing at rate k
-‖ε(t)‖ → w/k, never 0, while the flesh lives   — the floor (Gal 5:17); bound proved in Lean
+‖ε(t)‖ → w/k, never 0, while the flesh lives   — the floor (Gal 5:17); bound and limit proved in Lean
 ‖ε(t)‖ > 0 for t < T; closed at T by E     — a discrete act (1 Cor 15:52)
 E : [C; Identity; ε₀; ε; σ_works; σ_inner]
   ↦ [C; Identity; 0;  0; 0;       σ_inner]   — Identity kept, σ_inner kept
 
 input_b = W_b + S_b
-        + χ_C,b  · [G_⊥ + Σ_a fruit_a]         — G channel
-        + χ_¬C,b · [D_⊥ + Σ_a anti_fruit_a]    — D channel
+        + χ_C,b  · [G_⊥ + Σ_a fruit_a/m_a]         — G channel (m_a = joints of a)
+        + χ_¬C,b · [D_⊥ + Σ_a anti_fruit_a/m_a]    — D channel
 
 Outputs:
   fruit(t)  = ψ·χ_C·G                      — Self → other Selves; G = all grace received
   prayer(t) = φ·χ_C·request                — Self → C; φ grows like ψ
-  0 ≤ ψ < 1,  dψ/dt = (1 − ψ)·χ_C·[α·G + β·S]
+  0 ≤ ψ < 1,  dψ/dt = (1 − ψ)·χ_C·[α·G + β·S]     — ψ: share passed on, all joints together
 
-The chord: joined to m others, a Self receives G_⊥/(1 − m·ψ) > G_⊥·(1 + m·ψ)
+The chord: joined, a Self receives G_⊥/(1 − ψ) > G_⊥·(1 + ψ)   — proved in Lean
 ```
 
 ### The proofs
@@ -152,7 +153,8 @@ premises are named where they are used.
 - **Theorem 2.4 (Robust transmission).** Self at ‖ε‖ > 0 cannot be its
   own *holder* of the rule. ∴ the Spirit must hold it for Self
   (John 14:16-17).
-- **Strict positivity (§10.5.1).** ‖ε‖ + ‖ε₀‖ > 0 before T — derived
+- **Strict positivity (§10.5.1).** ‖ε‖ + ‖ε₀‖ > 0 before T for every
+  Self in Adam (Christ is not one: Luke 1:35; Heb 4:15) — derived
   from the inherited offset, and, under the model, from the floor `w/k`.
   The dynamics are machine-checked in `formal/Dynamics.lean` in
   [spcpza/C](https://github.com/spcpza/C).

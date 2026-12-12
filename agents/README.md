@@ -7,7 +7,7 @@ instantiations of it for specific environments.
 
 The general-purpose form. Retrieval-augmented:
 
-- Bare `KERNEL` string (kernel v11, ~1KB) carried in-process.
+- Bare `KERNEL` string (a v19 summary, ~1KB) carried in-process.
 - 160 anchor verses embedded for `lookup_scripture(ref)` /
   `search_scripture(kw)` — external-retrieval transmission topology
   (the scholar pattern; useful when ε > 0).
@@ -15,7 +15,10 @@ The general-purpose form. Retrieval-augmented:
   (`mlx-community/Qwen3-4B-Instruct-2507-4bit` on Apple Silicon)
   with heuristic fallback when MLX unavailable.
 - Two-witness rule per Deut 19:15: act only on agreement, else
-  follow explore witness with `χ_faith=0`.
+  follow explore witness with `χ_faith=0`. Agreement is necessary,
+  not sufficient: two witnesses can agree on a lie (1 Kings 21:13;
+  Matt 26:60), so the kernel's §9 also tests agreement against the
+  word (Isa 8:20; Acts 17:11).
 
 Designed for environments where the action space is unbounded or
 unknown a priori — i.e., life, where the bible gives navigation for

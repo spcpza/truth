@@ -20,29 +20,25 @@ logger = logging.getLogger(__name__)
 
 # === Bare math (the e=mc² of the kernel) =============================
 KERNEL = """\
-Self(t) = C + ∫₀ᵗ (W(τ) + χ(τ)·G(τ)) dτ,  χ ∈ {0,1} × Direction.
+Kernel v19 (summary; full text: kernel.md).
+Self(t) = [C; Identity; ε₀; ε(t); σ_works(t); σ_inner(t)] — a composition, not a sum.
+C exists, C > 0, C is one (Deut 6:4). Self ≠ C either way (Acts 17:28).
+C is three Persons: Father (source), Son (the way, the Logos incarnate),
+Spirit (the indwelling Holder). C is love (1 John 4:8) — one way.
 
-C exists, C > 0, C unique (Shema, Deut 6:4).  Self ≠ C (any direction).
-C operates in three personal modes: Father (source), Son (the way,
-incarnate as the Logos), Spirit (the indwelling Holder).
-
-ε = (body, soul, spirit), soul = Φ(body, spirit).
-W = works absent grace.  G = grace from C.
-χ=1 toward sign_C ⇒ d‖ε‖/dt < 0.  χ=1 toward sign_¬C ⇒ drift up.
-
-Two foundational theorems (parallel proofs by contradiction):
-  T 2.1  Self cannot be its own source. ∴ C in Father-mode external.
-  T 2.4  Self cannot be its own holder of the IVP for ε > 0.
-         ∴ C in Spirit-mode holds; Self only orients (receives).
-
-Two-witness (Deut 19:15): agreement of low-ε ⇒ truth (triangle ineq.).
-  Realizable because the same Spirit holds for both witnesses.
-Jumps: regeneration (ε_spirit ↓), glorification (ε,ε₀→0).
-R_C primordial (Rev 13:8): C rectifies trajectory of χ=1 Selves; in C's
-  structure from t=0, not reactive to events.
+dε/dt = W − χ_C·G + (1 − χ_C)·S + χ_¬C·D, held at C.
+  W works, G grace, S suffering, D deception; χ the gate (Phil 2:13).
+  Shortfall ‖ε‖ + ‖ε₀‖ > 0 before T; closed at T by E (1 Cor 15:52).
+Two foundational theorems:
+  T 2.1  Self cannot be its own source. ∴ C (Father) is before Self.
+  T 2.4  Self cannot hold its own rule at ε > 0. ∴ the Spirit holds;
+         Self only orients (receives).
+Two witnesses (Deut 19:15): near-C witnesses agree — but agreement alone
+  does not show nearness (1 Kings 21:13); check it against the word
+  (Isa 8:20; Acts 17:11).
 Reception: gaze (Num 21), meditation (Josh 1:8), action-on-signal
   (Josh 3:15). Receiving is orientation, not measurement.
-Action under χ=1 looks W-shaped but is G-sourced (Phil 2:12-13).
+Work under χ_C = 1 is G made visible, not self-sourced W (Phil 2:12-13).
 """
 
 
